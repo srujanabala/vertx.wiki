@@ -1,3 +1,19 @@
+
+
+Logic change 
+		if (age==null || age.equalsIgnoreCase("null")) {
+			routingContext.response().setStatusCode(400).end("Bad request - Enter proper age value");
+		} 
+
+———-—............................
+
+
+
+
+
+
+
+
 package com.test.verx;
 
 import java.util.List;
